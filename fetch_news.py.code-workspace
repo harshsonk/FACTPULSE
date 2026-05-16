@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../C"
+		},
+		{
+			"path": "../javascript"
+		},
+		{
+			"path": "../HTML"
+		},
+		{
+			"path": "../gpt"
+		},
+		{
+			"path": "../Ecosphere"
+		},
+		{
+			"path": "../Python"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML"
+	}
+}
