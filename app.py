@@ -12,7 +12,12 @@ vectorizer = pickle.load(open("vectorizer.pkl", "rb"))
 fake_model = pickle.load(open("fake_model.pkl", "rb"))
 fake_vectorizer = pickle.load(open("fake_vectorizer.pkl", "rb"))
 
-NEWS_API_KEY = "31cb503bae2a4d7985fb4ffa98c707be"
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+NEWS_API_KEY = os.getenv("NEWS_API_KEY")
 
 # -------- Cache --------
 ollama_cache = {}
